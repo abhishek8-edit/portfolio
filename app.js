@@ -13,8 +13,8 @@ const PORTFOLIO_CONFIG = {
   // Add a Formspree or Web3Forms endpoint URL to enable live form submissions:
   contactFormEndpoint: "",
   channels: {
-    whatsappUrl: "",
-    email: "",
+    whatsappUrl: "https://wa.me/918743900268?text=Hi%20Abhishek%2C%20I%27d%20like%20to%20discuss%20a%20video%20editing%20project.",
+    email: "abhishek.work628@gmail.com",
     instagramUrl: "",
     youtubeUrl: ""
   }
@@ -408,7 +408,13 @@ function initContactChannels() {
     const key = btn.dataset.channel;
     const target = map[key];
     if (target) {
-      btn.querySelector(".channel-pill-note").textContent = key === "email" ? email : "Open →";
+      if (key === "email") {
+        btn.querySelector(".channel-pill-note").textContent = email;
+      } else if (key === "whatsapp") {
+        btn.querySelector(".channel-pill-note").textContent = "+91 87439 00268 →";
+      } else {
+        btn.querySelector(".channel-pill-note").textContent = "Open →";
+      }
     }
 
     btn.addEventListener("click", () => {
@@ -421,6 +427,12 @@ function initContactChannels() {
   });
 
   const activeFooter = [];
+  if (whatsappUrl) {
+    activeFooter.push(`<a href="${whatsappUrl}" target="_blank" rel="noopener noreferrer">WhatsApp</a>`);
+  }
+  if (email) {
+    activeFooter.push(`<a href="mailto:${email}">${email}</a>`);
+  }
   if (instagramUrl) {
     activeFooter.push(`<a href="${instagramUrl}" target="_blank" rel="noopener noreferrer">Instagram</a>`);
   }
@@ -448,9 +460,17 @@ contactForm.addEventListener("submit", async (event) => {
     const brief = `Name: ${name}\nEmail: ${email}\nService: ${service}\nDetails: ${details}`;
     try {
       await navigator.clipboard.writeText(brief);
-      formFeedback.textContent =
-        "No live form backend is configured yet, so your project brief was copied to clipboard. Add contactFormEndpoint in app.js for direct delivery.";
     } catch {
+      // Ignore clipboard permission denial
+    }
+
+    const recipient = PORTFOLIO_CONFIG.channels.email;
+    if (recipient) {
+      const subject = encodeURIComponent(`Video Editing Inquiry — ${service} (${name})`);
+      const body = encodeURIComponent(brief);
+      window.location.href = `mailto:${recipient}?subject=${subject}&body=${body}`;
+      formFeedback.textContent = `Opening your email draft to ${recipient} (and copied your project brief to clipboard).`;
+    } else {
       formFeedback.textContent =
         "No live form backend is configured yet. Add contactFormEndpoint in app.js for direct delivery.";
     }
@@ -514,9 +534,13 @@ function initScrollReveals() {
 
   // Active nav link scroll-spy
   const navLinks = document.querySelectorAll(".nav-links a");
-  const sections = Array.from(navLinks)
-    .map((link) => document.querySelector(link.getAttribute("href")))
-    .filter(Boolean);
+  const watchedSections = [
+    ...Array.from(navLinks)
+      .map((link) => document.querySelector(link.getAttribute("href")))
+      .filter(Boolean),
+    document.getElementById("faq"),
+    document.getElementById("contact")
+  ].filter(Boolean);
 
   const spyObserver = new IntersectionObserver(
     (entries) => {
@@ -536,7 +560,7 @@ function initScrollReveals() {
     { threshold: 0.35 }
   );
 
-  sections.forEach((sec) => spyObserver.observe(sec));
+  watchedSections.forEach((sec) => spyObserver.observe(sec));
 
   window.addEventListener(
     "scroll",
