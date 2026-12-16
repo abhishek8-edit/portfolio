@@ -96,7 +96,6 @@ const PROJECT_SLOTS = [
 /* ==========================================================================
    DOM References
    ========================================================================== */
-const customCursor = document.getElementById("customCursor");
 const scrollProgress = document.getElementById("scrollProgress");
 const heroSection = document.getElementById("home");
 const heroPreviewCard = document.getElementById("heroPreviewCard");
@@ -173,20 +172,10 @@ function initSplitHeadline() {
 }
 
 /* ==========================================================================
-   Hero Spotlight & Subtle Card Tilt + Magnetic Buttons + Custom Cursor
+   Hero Spotlight & Subtle Card Tilt + Magnetic Buttons
    ========================================================================== */
 function initPointerInteractions() {
   if (prefersReduced || !hasFinePointer) return;
-
-  customCursor.classList.add("is-active");
-  document.addEventListener("mousemove", (event) => {
-    customCursor.style.transform = `translate3d(${event.clientX - 14}px, ${event.clientY - 14}px, 0)`;
-  });
-
-  document.querySelectorAll("a, button, [role='button']").forEach((el) => {
-    el.addEventListener("mouseenter", () => customCursor.classList.add("is-hover"));
-    el.addEventListener("mouseleave", () => customCursor.classList.remove("is-hover"));
-  });
 
   heroSection.addEventListener("mousemove", (event) => {
     const rect = heroSection.getBoundingClientRect();

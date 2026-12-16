@@ -101,35 +101,6 @@ button {
   left: 16px;
 }
 
-/* Custom Cursor (Desktop Pointer Only) */
-.custom-cursor {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 28px;
-  height: 28px;
-  border-radius: 50%;
-  border: 1.5px solid rgba(255, 92, 0, 0.75);
-  pointer-events: none;
-  transform: translate3d(-100px, -100px, 0);
-  transition: width 180ms var(--ease), height 180ms var(--ease), border-color 180ms var(--ease), background-color 180ms var(--ease);
-  z-index: 400;
-  display: none;
-}
-
-@media (pointer: fine) {
-  .custom-cursor.is-active {
-    display: block;
-  }
-
-  .custom-cursor.is-hover {
-    width: 44px;
-    height: 44px;
-    background-color: rgba(255, 92, 0, 0.14);
-    border-color: var(--accent);
-  }
-}
-
 .container {
   width: 100%;
   max-width: var(--container);
@@ -1467,10 +1438,6 @@ h3,
     opacity: 1;
     transform: none;
     transition: none;
-  }
-
-  .custom-cursor {
-    display: none !important;
   }
 
   *,
