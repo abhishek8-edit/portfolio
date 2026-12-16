@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ABHISHEK — Video Editor | Cinematic Editing, Motion &amp; Sound</title>
+  <meta
+    name="description"
+    content="Abhishek is a freelance video editor helping YouTubers, content creators, influencers, streamers, and personal brands turn raw footage into engaging videos."
+  />
+  <meta property="og:title" content="ABHISHEK — Video Editor" />
+  <meta
+    property="og:description"
+    content="Video editing that makes content stand out. Storytelling, motion graphics, dynamic editing, and sound design."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/abhishek-portrait.jpg" />
+  <meta name="theme-color" content="#0B0B0B" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%238B0D1A'/%3E%3Cpath d='M26 20v24l20-12z' fill='%23F5F2ED'/%3E%3C/svg%3E"
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css?v=12" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Abhishek Video Editor Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M8 5v14l11-7z" />
+          </svg>
+        </span>
+        <span class="brand-text">ABHISHEK <span class="brand-role">VIDEO EDITOR</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#software">Software</a>
+        <a href="#process">Process</a>
+        <a href="#about">About</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta">
+          <span class="btn-roll"><span>Let&rsquo;s Work</span><span aria-hidden="true">Let&rsquo;s Work</span></span>
+        </a>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileNav"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile Navigation" hidden>
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#software">Software</a>
+      <a href="#process">Process</a>
+      <a href="#about">About</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact" class="btn btn-primary btn-full">Let&rsquo;s Work Together</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section" id="home">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-center reveal">
+          <div class="identity-badge">
+            <span class="badge-dot" aria-hidden="true"></span>
+            <span>ABHISHEK &mdash; FREELANCE VIDEO EDITOR</span>
+          </div>
+
+          <h1 class="hero-title">
+            VIDEO EDITING THAT<br />
+            <span class="hero-serif">Makes Content Stand Out.</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            I help creators and brands transform raw footage into engaging videos through storytelling, motion graphics, dynamic editing, and sound design.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-primary">
+              <span class="btn-roll"><span>View My Work</span><span aria-hidden="true">View My Work</span></span>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span class="btn-roll"><span>Let&rsquo;s Work Together</span><span aria-hidden="true">Let&rsquo;s Work Together</span></span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Large Cinematic Showreel Preview -->
+        <div class="showreel-showcase reveal" id="showreelTrigger" role="button" tabindex="0" aria-label="Inspect Showreel Slot">
+          <div class="showreel-frame">
+            <div class="showreel-bar">
+              <span class="pill-tag">SHOWREEL &middot; RESERVED SLOT</span>
+              <span class="frame-meta">16:9 CINEMATIC FRAME</span>
+            </div>
+            <div class="showreel-middle">
+              <span class="play-ring" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </span>
+              <h2>Main Editing Showreel</h2>
+              <p>Reserved for my upcoming highlight reel. Replace this placeholder in <code>app.js</code> with your real showreel video.</p>
+            </div>
+            <div class="showreel-bar showreel-bar-bottom">
+              <span>YOUTUBERS &middot; CREATORS &middot; INFLUENCERS &middot; STREAMERS &middot; PERSONAL BRANDS</span>
+              <span>CLICK TO PREVIEW SLOT</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Animated Video Showcase Strips -->
+    <section class="strips-section" aria-label="Animated video showcase strips">
+      <div class="container strips-header reveal">
+        <p class="eyebrow">FORMAT SHOWCASE</p>
+        <p class="strips-note">Continuous preview strips &mdash; hover to pause. Replace each labelled slot with your real vertical and widescreen clips.</p>
+      </div>
+
+      <!-- Strip 1: Portrait 4:5 / 9:16 Clips (Leftward) -->
+      <div class="marquee-row" aria-label="Vertical video showcase strip">
+        <div class="marquee-track track-left" id="stripTrackOne"></div>
+      </div>
+
+      <!-- Strip 2: Widescreen & Motion Clips (Rightward) -->
+      <div class="marquee-row" aria-label="Widescreen video showcase strip">
+        <div class="marquee-track track-right" id="stripTrackTwo"></div>
+      </div>
+    </section>
+
+    <!-- Services Section (Exact 6 Services) -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header-center reveal">
+          <p class="eyebrow">SERVICES</p>
+          <h2 class="section-title">Editing Built for <span class="title-serif">Attention.</span></h2>
+          <p class="section-subtitle">
+            Six specialized post-production services tailored for YouTubers, content creators, influencers, streamers, and personal brands.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="glass-card service-card reveal">
+            <div class="service-head">
+              <span class="service-num">01</span>
+              <span class="service-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="7" y="2" width="10" height="20" rx="2" />
+                  <path d="M11 18h2" />
+                </svg>
+              </span>
+            </div>
+            <h3>Shorts &amp; Reels Editing</h3>
+            <p>Dynamic short-form videos, engaging captions, transitions, pacing, and sound effects.</p>
+          </article>
+
+          <article class="glass-card service-card reveal">
+            <div class="service-head">
+              <span class="service-num">02</span>
+              <span class="service-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="4" width="20" height="14" rx="2" />
+                  <path d="m10 9 5 3-5 3V9z" />
+                  <path d="M8 21h8" />
+                </svg>
+              </span>
+            </div>
+            <h3>YouTube Long-Form Editing</h3>
+            <p>Professional long-form editing, storytelling, B-roll integration, pacing, and visual engagement.</p>
+          </article>
+
+          <article class="glass-card service-card reveal">
+            <div class="service-head">
+              <span class="service-num">03</span>
+              <span class="service-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3z" />
+                  <path d="M12 12 20 7.5" />
+                  <path d="M12 12v9" />
+                  <path d="M12 12 4 7.5" />
+                </svg>
+              </span>
+            </div>
+            <h3>Motion Graphics</h3>
+            <p>Animated graphics, typography, keyframe animations, and visual elements.</p>
+          </article>
+
+          <article class="glass-card service-card reveal">
+            <div class="service-head">
+              <span class="service-num">04</span>
+              <span class="service-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="6" cy="6" r="3" />
+                  <circle cx="6" cy="18" r="3" />
+                  <path d="M20 4 8.12 15.88" />
+                  <path d="M14.47 14.48 20 20" />
+                  <path d="M8.12 8.12 12 12" />
+                </svg>
+              </span>
+            </div>
+            <h3>Content Clipping</h3>
+            <p>Transforming long videos, streams, and creator content into engaging short clips.</p>
+          </article>
+
+          <article class="glass-card service-card reveal">
+            <div class="service-head">
+              <span class="service-num">05</span>
+              <span class="service-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="8" r="4" />
+                  <path d="M4 20c1.8-3.4 4.8-5 8-5s6.2 1.6 8 5" />
+                </svg>
+              </span>
+            </div>
+            <h3>Talking-Head Editing</h3>
+            <p>Clean cuts, dynamic captions, punch-ins, B-roll, and storytelling.</p>
+          </article>
+
+          <article class="glass-card service-card reveal">
+            <div class="service-head">
+              <span class="service-num">06</span>
+              <span class="service-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 18v-6a9 9 0 0 1 18 0v6" />
+                  <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z" />
+                </svg>
+              </span>
+            </div>
+            <h3>Sound Design</h3>
+            <p>Sound effects, impacts, risers, transitions, audio enhancement, and music synchronization.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects / Portfolio -->
+    <section class="section section-warm" id="work">
+      <div class="container">
+        <div class="section-header-center reveal">
+          <p class="eyebrow">FEATURED PROJECTS</p>
+          <h2 class="section-title">Selected <span class="title-serif">Showcase.</span></h2>
+          <p class="section-subtitle">
+            Browse by format and style. Editable placeholders are clearly marked until real client videos and thumbnails are added.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true" type="button">All</button>
+          <button class="filter-btn" data-filter="talking-head" role="tab" aria-selected="false" type="button">Talking Head</button>
+          <button class="filter-btn" data-filter="shorts-reels" role="tab" aria-selected="false" type="button">Shorts &amp; Reels</button>
+          <button class="filter-btn" data-filter="content-clipping" role="tab" aria-selected="false" type="button">Content Clipping</button>
+          <button class="filter-btn" data-filter="youtube-longform" role="tab" aria-selected="false" type="button">YouTube Long-Form</button>
+          <button class="filter-btn" data-filter="motion-graphics" role="tab" aria-selected="false" type="button">Motion Graphics</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Populated from PROJECT_SLOTS in app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Software Section -->
+    <section class="section" id="software">
+      <div class="container">
+        <div class="section-header-center reveal">
+          <p class="eyebrow">SOFTWARE</p>
+          <h2 class="section-title">Tools Behind the <span class="title-serif">Timeline.</span></h2>
+          <p class="section-subtitle">
+            Dedicated post-production tools for assembly, motion graphics, and color finishing.
+          </p>
+        </div>
+
+        <div class="software-grid">
+          <article class="glass-card software-card reveal">
+            <div class="software-logo" aria-hidden="true">
+              <svg viewBox="0 0 64 64" width="58" height="58" role="img" aria-label="Adobe Premiere Pro">
+                <rect x="2" y="2" width="60" height="60" rx="13" fill="#00005B" stroke="#9999FF" stroke-width="2.5" />
+                <text x="32" y="42" text-anchor="middle" fill="#9999FF" font-family="Inter, sans-serif" font-size="27" font-weight="700" letter-spacing="-1">Pr</text>
+              </svg>
+            </div>
+            <div>
+              <h3>Adobe Premiere Pro</h3>
+              <p>Timeline assembly, multi-cam cuts, B-roll pacing, and final delivery.</p>
+            </div>
+          </article>
+
+          <article class="glass-card software-card reveal">
+            <div class="software-logo" aria-hidden="true">
+              <svg viewBox="0 0 64 64" width="58" height="58" role="img" aria-label="Adobe After Effects">
+                <rect x="2" y="2" width="60" height="60" rx="13" fill="#00005B" stroke="#9999FF" stroke-width="2.5" />
+                <text x="32" y="42" text-anchor="middle" fill="#9999FF" font-family="Inter, sans-serif" font-size="27" font-weight="700" letter-spacing="-1">Ae</text>
+              </svg>
+            </div>
+            <div>
+              <h3>Adobe After Effects</h3>
+              <p>Motion graphics, kinetic typography, keyframe animations, and callouts.</p>
+            </div>
+          </article>
+
+          <article class="glass-card software-card reveal">
+            <div class="software-logo" aria-hidden="true">
+              <svg viewBox="0 0 64 64" width="58" height="58" role="img" aria-label="DaVinci Resolve">
+                <rect x="2" y="2" width="60" height="60" rx="13" fill="#141416" stroke="#3E3E44" stroke-width="2" />
+                <circle cx="32" cy="22" r="9.5" fill="#FF5A4E" />
+                <circle cx="22.5" cy="39" r="9.5" fill="#4BD16F" />
+                <circle cx="41.5" cy="39" r="9.5" fill="#3B9BFF" />
+                <circle cx="32" cy="33" r="4.5" fill="#141416" />
+              </svg>
+            </div>
+            <div>
+              <h3>DaVinci Resolve</h3>
+              <p>Color correction, look grading, audio sweetening, and clean exports.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="section section-warm" id="process">
+      <div class="container">
+        <div class="section-header-center reveal">
+          <p class="eyebrow">PROCESS</p>
+          <h2 class="section-title">How We <span class="title-serif">Work Together.</span></h2>
+        </div>
+
+        <div class="process-grid">
+          <article class="glass-card process-card reveal">
+            <span class="process-num">01</span>
+            <h3>Understand</h3>
+            <p>Understand the content, audience, references, and project requirements.</p>
+          </article>
+          <article class="glass-card process-card reveal">
+            <span class="process-num">02</span>
+            <h3>Edit &amp; Structure</h3>
+            <p>Edit the footage, tighten pacing, and build a clear visual story.</p>
+          </article>
+          <article class="glass-card process-card reveal">
+            <span class="process-num">03</span>
+            <h3>Motion &amp; Sound</h3>
+            <p>Add motion graphics, dynamic captions, transitions, and layered sound design.</p>
+          </article>
+          <article class="glass-card process-card reveal">
+            <span class="process-num">04</span>
+            <h3>Review &amp; Deliver</h3>
+            <p>Review feedback, refine final details, and deliver in the required format.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About / Why Work With Me -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <figure class="about-portrait-card">
+            <img
+              src="assets/abhishek-portrait.jpg"
+              alt="Abhishek — Freelance Video Editor"
+              class="about-portrait-img"
+              loading="lazy"
+            />
+          </figure>
+        </div>
+
+        <div class="about-content reveal">
+          <p class="eyebrow">ABOUT</p>
+          <h2 class="section-title"><span class="name-highlight">ABHISHEK</span> &mdash; <span class="title-serif">More Than Just Cuts.</span></h2>
+          <p class="about-lead">
+            I&rsquo;m Abhishek, a freelance video editor working with YouTubers, content creators, Instagram influencers, streamers, and personal brands.
+          </p>
+          <p>
+            My focus goes beyond trimming dead air. Every project is built around intentional storytelling, sharp pacing, clean motion graphics, expressive sound design, and consistent visual quality so your content feels cohesive and memorable.
+          </p>
+
+          <dl class="about-specs">
+            <div class="spec-row">
+              <dt>Focus</dt>
+              <dd>Shorts &amp; Reels &middot; YouTube Long-Form &middot; Talking-Head &middot; Clipping</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Clients</dt>
+              <dd>YouTubers &middot; Creators &middot; Influencers &middot; Streamers &middot; Personal Brands</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Craft</dt>
+              <dd>Storytelling &middot; Motion Graphics &middot; Dynamic Captions &middot; Sound Design</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Stack</dt>
+              <dd>Premiere Pro &middot; After Effects &middot; DaVinci Resolve</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section section-warm" id="faq">
+      <div class="container faq-container">
+        <div class="section-header-center reveal">
+          <p class="eyebrow">FAQ</p>
+          <h2 class="section-title">Common <span class="title-serif">Questions.</span></h2>
+        </div>
+
+        <div class="faq-list reveal" id="faqList">
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>What type of videos do you edit?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>I edit Shorts &amp; Reels, YouTube long-form videos, talking-head content, clipped highlights from streams or long videos, and motion-graphics-driven creator edits.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Do you edit both Shorts and long-form videos?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Yes. I handle both 16:9 YouTube long-form videos and 9:16 vertical Shorts/Reels, as well as repurposing long videos into short clips.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Can I provide my own footage?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Yes, you can share your raw footage, voiceovers, brand assets, and style references via your preferred cloud drive link.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Do you provide captions and sound design?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Yes. Dynamic captions, kinetic typography, transitions, risers, impacts, audio cleanup, and music synchronization are part of my editing workflow.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>How can I get started?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Reach out through the contact section below with your video type, raw footage details, and any reference links so we can align on scope and next steps.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact CTA Banner & Form -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div class="cta-banner-copy">
+            <p class="eyebrow">CONTACT</p>
+            <h2 class="cta-title">LET&rsquo;S CREATE SOMETHING <span class="title-serif">That Stands Out.</span></h2>
+            <p class="cta-sub">
+              Have raw footage ready for sharper storytelling, motion, and sound? Share your project details below.
+            </p>
+
+            <div class="channel-grid" id="channelGrid">
+              <div class="channel-pill">
+                <span>Email</span>
+                <span class="channel-state">Placeholder &mdash; Pending</span>
+              </div>
+              <div class="channel-pill">
+                <span>Instagram</span>
+                <span class="channel-state">Placeholder &mdash; Pending</span>
+              </div>
+              <div class="channel-pill">
+                <span>YouTube</span>
+                <span class="channel-state">Placeholder &mdash; Pending</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="clientName">Name</label>
+              <input type="text" id="clientName" name="name" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="clientEmail">Email</label>
+              <input type="email" id="clientEmail" name="email" placeholder="you@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="serviceType">Service</label>
+              <select id="serviceType" name="service">
+                <option value="Shorts & Reels Editing">Shorts &amp; Reels Editing</option>
+                <option value="YouTube Long-Form Editing">YouTube Long-Form Editing</option>
+                <option value="Motion Graphics">Motion Graphics</option>
+                <option value="Content Clipping">Content Clipping</option>
+                <option value="Talking-Head Editing">Talking-Head Editing</option>
+                <option value="Sound Design">Sound Design</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="projectDetails">Project Details</label>
+              <textarea
+                id="projectDetails"
+                name="details"
+                rows="4"
+                placeholder="Tell me about your content, footage length, and style references..."
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <span class="btn-roll"><span>Send Inquiry</span><span aria-hidden="true">Send Inquiry</span></span>
+            </button>
+            <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <div>
+          <a href="#home" class="brand">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M8 5v14l11-7z" />
+              </svg>
+            </span>
+            <span class="brand-text">ABHISHEK <span class="brand-role">VIDEO EDITOR</span></span>
+          </a>
+          <p class="footer-tagline">
+            Freelance video editor for YouTubers, creators, influencers, streamers, and personal brands.
+          </p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer Navigation">
+          <a href="#home">Home</a>
+          <a href="#services">Services</a>
+          <a href="#work">Work</a>
+          <a href="#software">Software</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="copyrightYear"></span> ABHISHEK. All rights reserved.</p>
+        <p id="footerSocialLinks">Verified social links will appear here once added.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project / Showreel Modal -->
+  <div class="modal-backdrop" id="previewModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close preview">&times;</button>
+      <div class="modal-media" id="modalMedia"></div>
+      <div class="modal-body">
+        <div class="modal-meta">
+          <span id="modalCategory"></span>
+          <span id="modalFormat"></span>
+        </div>
+        <h3 id="modalTitle"></h3>
+        <p id="modalDescription"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js?v=6"></script>
+</body>
+</html>
