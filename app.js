@@ -520,6 +520,10 @@ function initScrollReveals() {
 
   const spyObserver = new IntersectionObserver(
     (entries) => {
+      if (window.scrollY < 160) {
+        navLinks.forEach((link) => link.classList.remove("is-active"));
+        return;
+      }
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
           const id = `#${entry.target.id}`;
@@ -533,11 +537,56 @@ function initScrollReveals() {
   );
 
   sections.forEach((sec) => spyObserver.observe(sec));
+
+  window.addEventListener(
+    "scroll",
+    () => {
+      if (window.scrollY < 160) {
+        navLinks.forEach((link) => link.classList.remove("is-active"));
+      }
+    },
+    { passive: true }
+  );
+}
+
+/* ==========================================================================
+   Ensure Fresh Page Opens Start at Hero Section
+   ========================================================================== */
+function ensureTopOnOpen() {
+  if ("scrollRestoration" in history) {
+    history.scrollRestoration = "manual";
+  }
+
+  const jumpTop = () => {
+    try {
+      window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+    } catch {
+      window.scrollTo(0, 0);
+    }
+  };
+
+  if (!window.location.hash || window.location.hash === "#home") {
+    jumpTop();
+    window.addEventListener("load", () => {
+      if (!window.location.hash || window.location.hash === "#home") {
+        jumpTop();
+      }
+    });
+  }
+
+  document.querySelectorAll('a[href="#home"]').forEach((anchor) => {
+    anchor.addEventListener("click", (event) => {
+      event.preventDefault();
+      window.scrollTo({ top: 0, left: 0, behavior: prefersReduced ? "auto" : "smooth" });
+      history.replaceState(null, "", window.location.pathname + window.location.search);
+    });
+  });
 }
 
 /* ==========================================================================
    Init
    ========================================================================== */
+ensureTopOnOpen();
 initSplitHeadline();
 initPointerInteractions();
 renderProjects("all");

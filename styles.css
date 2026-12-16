@@ -132,6 +132,11 @@ h3,
 .section {
   padding: 100px 0;
   border-top: 1px solid var(--border);
+  scroll-margin-top: 84px;
+}
+
+#home {
+  scroll-margin-top: 0;
 }
 
 .section-charcoal {
@@ -633,8 +638,8 @@ h3,
 }
 
 .service-card {
-  background-color: var(--bg-card);
-  border: 1px solid var(--border);
+  background: linear-gradient(155deg, rgba(255, 107, 26, 0.07) 0%, var(--bg-card) 60%);
+  border: 1px solid var(--border-accent);
   border-radius: var(--radius);
   padding: 28px;
   display: flex;
@@ -646,13 +651,11 @@ h3,
 .service-card:hover {
   transform: translateY(-4px);
   border-color: var(--accent);
-  background-color: var(--bg-card-hover);
+  background: linear-gradient(155deg, rgba(255, 107, 26, 0.12) 0%, var(--bg-card-hover) 65%);
 }
 
 .service-featured {
   grid-column: span 2;
-  background: linear-gradient(155deg, rgba(255, 92, 0, 0.08) 0%, var(--bg-card) 60%);
-  border-color: var(--border-accent);
 }
 
 .service-head {
@@ -669,13 +672,13 @@ h3,
 }
 
 .service-icon {
-  color: var(--text-secondary);
-  transition: color 220ms var(--ease);
+  color: var(--accent);
+  transition: color 220ms var(--ease), transform 220ms var(--ease);
 }
 
-.service-card:hover .service-icon,
-.service-featured .service-icon {
-  color: var(--accent);
+.service-card:hover .service-icon {
+  color: var(--accent-hover);
+  transform: scale(1.06);
 }
 
 .service-card h3 {
