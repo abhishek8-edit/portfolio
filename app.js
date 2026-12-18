@@ -3,12 +3,12 @@
    ========================================================================== */
 const PORTFOLIO_CONFIG = {
   showreel: {
-    title: "Main Editing Showreel — Reserved",
+    title: "Cinematic Showreel — Abhishek",
     categoryLabel: "Showreel",
-    format: "16:9 Widescreen",
+    format: "16:9 · 1080p (00:45)",
     description:
-      "Reserved 16:9 showreel slot. Add a YouTube embed URL, Vimeo link, or local .mp4 path in app.js when ready.",
-    videoUrl: ""
+      "45-second cinematic showreel showcasing short-form hooks, YouTube storytelling, motion graphics, and sound design.",
+    videoUrl: "assets/cinematic-showreel.mp4"
   },
   // Add a Formspree or Web3Forms endpoint URL to enable live form submissions:
   contactFormEndpoint: "",
@@ -99,6 +99,8 @@ const PROJECT_SLOTS = [
 const scrollProgress = document.getElementById("scrollProgress");
 const heroSection = document.getElementById("home");
 const heroPreviewCard = document.getElementById("heroPreviewCard");
+const showreelVideo = document.getElementById("showreelVideo");
+const showreelOverlay = document.getElementById("showreelOverlay");
 const playShowreelBtn = document.getElementById("playShowreelBtn");
 const projectsGrid = document.getElementById("projectsGrid");
 const filterButtons = document.querySelectorAll(".filter-btn");
@@ -320,20 +322,36 @@ function closeModal() {
   }
 }
 
+function startShowreelPlayback() {
+  if (!showreelVideo) {
+    openModal(PORTFOLIO_CONFIG.showreel, playShowreelBtn);
+    return;
+  }
+  if (showreelOverlay) showreelOverlay.classList.add("is-hidden");
+  showreelVideo.play().catch(() => {
+    // Allow manual click on native video controls if autoplay is blocked
+  });
+}
+
+if (showreelVideo && showreelOverlay) {
+  showreelVideo.addEventListener("play", () => showreelOverlay.classList.add("is-hidden"));
+  showreelVideo.addEventListener("ended", () => showreelOverlay.classList.remove("is-hidden"));
+}
+
 heroPreviewCard.addEventListener("click", () => {
   document.getElementById("showreel").scrollIntoView({ behavior: prefersReduced ? "auto" : "smooth" });
+  startShowreelPlayback();
 });
 
 heroPreviewCard.addEventListener("keydown", (event) => {
   if (event.key === "Enter" || event.key === " ") {
     event.preventDefault();
     document.getElementById("showreel").scrollIntoView({ behavior: prefersReduced ? "auto" : "smooth" });
+    startShowreelPlayback();
   }
 });
 
-playShowreelBtn.addEventListener("click", () => {
-  openModal(PORTFOLIO_CONFIG.showreel, playShowreelBtn);
-});
+playShowreelBtn.addEventListener("click", startShowreelPlayback);
 
 closeModalBtn.addEventListener("click", closeModal);
 

@@ -28,7 +28,7 @@
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="styles.css?v=16" />
+  <link rel="stylesheet" href="styles.css?v=17" />
   <script>
     if ("scrollRestoration" in history) {
       history.scrollRestoration = "manual";
@@ -118,10 +118,16 @@
 
         <!-- Hero Showreel Preview Card (Interactive Mouse Tilt) -->
         <div class="hero-preview-wrap reveal">
-          <div class="hero-preview-card" id="heroPreviewCard" role="button" tabindex="0" aria-label="Jump to Showreel">
+          <div class="hero-preview-card has-poster" id="heroPreviewCard" role="button" tabindex="0" aria-label="Watch Cinematic Showreel">
+            <img
+              src="assets/showreel-poster.jpg"
+              alt="Abhishek Cinematic Showreel preview frame"
+              class="preview-poster-img"
+            />
+            <div class="preview-scrim" aria-hidden="true"></div>
             <div class="preview-top">
-              <span class="preview-badge">SHOWREEL PREVIEW</span>
-              <span class="preview-spec">16:9 &middot; 4K READY</span>
+              <span class="preview-badge">CINEMATIC SHOWREEL</span>
+              <span class="preview-spec">16:9 &middot; 1080P &middot; 00:45</span>
             </div>
             <div class="preview-center">
               <span class="preview-play" aria-hidden="true">
@@ -129,8 +135,8 @@
                   <path d="M8 5v14l11-7z" />
                 </svg>
               </span>
-              <strong>Reserved Showreel Slot</strong>
-              <span>Placeholder ready for real footage</span>
+              <strong>Watch 2026 Showreel</strong>
+              <span>45s cut &middot; Storytelling, Motion &amp; Sound</span>
             </div>
             <div class="preview-bottom">
               <span>YOUTUBERS &middot; CREATORS &middot; STREAMERS</span>
@@ -149,26 +155,34 @@
             <h2 class="section-title">Cinematic Showreel Showcase</h2>
           </div>
           <p class="section-lead">
-            Reserved 16:9 player ready for my upcoming editing reel. No stock footage or fabricated work is shown.
+            A 45-second 1080p showcase highlighting short-form hooks, YouTube storytelling, motion graphics, and sound design.
           </p>
         </div>
 
         <div class="showreel-player-shell reveal">
           <div class="showreel-player" id="showreelPlayer">
-            <div class="showreel-overlay" id="showreelOverlay">
-              <span class="status-tag">PLACEHOLDER &mdash; REAL SHOWREEL PENDING</span>
-              <button type="button" class="showreel-play-btn magnetic-btn" id="playShowreelBtn" aria-label="Open showreel slot details">
+            <video
+              id="showreelVideo"
+              class="showreel-video"
+              src="assets/cinematic-showreel.mp4"
+              poster="assets/showreel-poster.jpg"
+              controls
+              playsinline
+              preload="metadata"
+            ></video>
+            <div class="showreel-overlay is-poster-overlay" id="showreelOverlay">
+              <span class="status-tag">CINEMATIC SHOWREEL &middot; 00:45</span>
+              <button type="button" class="showreel-play-btn magnetic-btn" id="playShowreelBtn" aria-label="Play Cinematic Showreel">
                 <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                   <path d="M8 5v14l11-7z" />
                 </svg>
               </button>
-              <h3>Add Your Main Showreel Here</h3>
-              <p>Paste a YouTube embed URL, Vimeo link, or local <code>.mp4</code> path in <code>app.js</code> to activate playback.</p>
+              <h3>Watch Full Showreel</h3>
             </div>
           </div>
           <div class="showreel-controls-bar">
-            <span>FORMAT: 16:9 WIDESCREEN</span>
-            <span>FOCUS: PACING &middot; MOTION &middot; SOUND DESIGN</span>
+            <span>FORMAT: 16:9 WIDESCREEN &middot; 1080P 30FPS</span>
+            <span>DURATION: 00:45 &middot; PACING &middot; MOTION &middot; SOUND DESIGN</span>
           </div>
         </div>
       </div>
@@ -642,6 +656,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=12"></script>
+  <script src="app.js?v=13"></script>
 </body>
 </html>

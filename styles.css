@@ -472,6 +472,8 @@ h3,
 }
 
 .hero-preview-card {
+  position: relative;
+  overflow: hidden;
   background: linear-gradient(155deg, rgba(255, 92, 0, 0.12) 0%, var(--bg-card) 55%);
   border: 1px solid var(--border-accent);
   border-radius: var(--radius);
@@ -483,6 +485,37 @@ h3,
   cursor: pointer;
   transform-style: preserve-3d;
   transition: transform 220ms var(--ease), border-color 220ms var(--ease);
+}
+
+.preview-poster-img,
+.preview-scrim {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.preview-poster-img {
+  object-fit: cover;
+  opacity: 0.52;
+  transition: transform 320ms var(--ease), opacity 240ms var(--ease);
+}
+
+.hero-preview-card:hover .preview-poster-img {
+  transform: scale(1.04);
+  opacity: 0.65;
+}
+
+.preview-scrim {
+  background: linear-gradient(180deg, rgba(8, 9, 12, 0.72) 0%, rgba(8, 9, 12, 0.45) 50%, rgba(8, 9, 12, 0.84) 100%);
+}
+
+.preview-top,
+.preview-center,
+.preview-bottom {
+  position: relative;
+  z-index: 2;
 }
 
 .hero-preview-card:hover {
@@ -551,29 +584,40 @@ h3,
 }
 
 .showreel-player {
+  position: relative;
   aspect-ratio: 16 / 9;
   width: 100%;
-  background: radial-gradient(circle at 50% 45%, rgba(255, 92, 0, 0.12) 0%, #090a0e 72%);
+  background: #08090c;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 28px;
   text-align: center;
+  overflow: hidden;
 }
 
-.showreel-player iframe,
-.showreel-player video {
+.showreel-video {
   width: 100%;
   height: 100%;
-  border: 0;
+  object-fit: cover;
+  display: block;
 }
 
 .showreel-overlay {
-  max-width: 480px;
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 50%, rgba(8, 9, 12, 0.35) 0%, rgba(8, 9, 12, 0.78) 100%);
   display: flex;
   flex-direction: column;
   align-items: center;
+  justify-content: center;
+  padding: 24px;
   gap: 14px;
+  transition: opacity 240ms var(--ease);
+}
+
+.showreel-overlay.is-hidden {
+  opacity: 0;
+  pointer-events: none;
 }
 
 .status-tag {
